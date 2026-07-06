@@ -1,0 +1,165 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#6a11cb,#2575fc);
+    min-height:100vh;
+    padding:40px;
+}
+
+.container{
+    width:95%;
+    max-width:1200px;
+    margin:auto;
+    background:#fff;
+    border-radius:15px;
+    padding:30px;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:15px;
+    margin-bottom:20px;
+}
+
+.header h1{
+    color:#333;
+    font-size:32px;
+}
+
+.add-btn{
+    background:#28a745;
+    color:#fff;
+    text-decoration:none;
+    padding:12px 18px;
+    border-radius:8px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.add-btn:hover{
+    background:#218838;
+}
+
+.summary{
+    margin-bottom:20px;
+    font-size:18px;
+    font-weight:bold;
+    color:#444;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#2575fc;
+    color:#fff;
+    padding:15px;
+}
+
+td{
+    padding:12px;
+    text-align:center;
+    border-bottom:1px solid #ddd;
+}
+
+tr:nth-child(even){
+    background:#f8f9fa;
+}
+
+tr:hover{
+    background:#eef4ff;
+}
+
+.edit-btn{
+    display:inline-block;
+    background:#ffc107;
+    color:#000;
+    text-decoration:none;
+    padding:8px 14px;
+    border-radius:6px;
+    margin-right:5px;
+}
+
+.edit-btn:hover{
+    background:#e0a800;
+}
+
+.delete-btn{
+    display:inline-block;
+    background:#dc3545;
+    color:#fff;
+    text-decoration:none;
+    padding:8px 14px;
+    border-radius:6px;
+}
+
+.delete-btn:hover{
+    background:#c82333;
+}
+
+form{
+    margin-top:20px;
+}
+
+input,
+textarea,
+select{
+    width:100%;
+    padding:12px;
+    margin:12px 0;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+textarea{
+    resize:vertical;
+    min-height:120px;
+}
+
+button{
+    background:#2575fc;
+    color:#fff;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#1d5fd1;
+}
+
+.back-btn{
+    display:inline-block;
+    margin-top:20px;
+    text-decoration:none;
+    color:#2575fc;
+    font-weight:bold;
+}
+
+@media(max-width:768px){
+
+.header{
+    flex-direction:column;
+    align-items:flex-start;
+}
+
+table{
+    display:block;
+    overflow-x:auto;
+}
+
+}
